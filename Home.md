@@ -1,6 +1,5 @@
 Welcome to the Handshake-Domains---TLD-web-3.0 wiki!
 
-Handshake-Domains---TLD-web-3.0
 About Handshake and Namebase Handshake decentralizes the root DNS zone and improves security of the internet
 
 Handshake Handshake is a naming protocol that’s backwards compatible with the existing DNS system. It does not replace the DNS protocol, but instead decentralizes the root zone file where TLD ownership information is stored by adding a distributed and decentralized blockchain-based system that no one controls and anyone can use. This allows for a root zone that is uncensorable, permissionless, and free of gatekeepers like ICANN. Every peer in the Handshake network cryptographically validates and manages the root zone, which completely removes the need for the Certificate Authority system (CAs). Names are logged on the Handshake blockchain, which is essentially one big distributed zone file to which anyone can add an entry.
